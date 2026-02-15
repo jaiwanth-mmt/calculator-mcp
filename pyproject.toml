@@ -1,0 +1,18 @@
+[project]
+name = "mcp-final-practice"
+version = "0.1.0"
+description = "FastMCP Calculator - Learning all MCP concepts"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=3.0.0b1",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "openai>=1.0.0",
+]
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_final"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
